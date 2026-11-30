@@ -3,6 +3,13 @@ import dynamic from 'next/dynamic'
 // NOTE: This is a dynamically generated file based on the config specified under the
 //       `components` key in each post's frontmatter.
 const components = {
+  'rimba-raya-burning': {
+    Map: dynamic(() =>
+      import('../../posts/rimba-raya-burning/map.js').then(
+        (mod) => mod.Map || mod.default
+      )
+    ),
+  },
   'pnw-wildfires-2026': {},
   'offsetsdb-cercarbono-isometric': {},
   'mapping-ocr-data': {
