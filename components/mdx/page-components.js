@@ -3,6 +3,13 @@ import dynamic from 'next/dynamic'
 // NOTE: This is a dynamically generated file based on the config specified under the
 //       `components` key in each post's frontmatter.
 const components = {
+  'agu-abstract-trends': {
+    Chart: dynamic(() =>
+      import('../../posts/agu-abstract-trends/chart.js').then(
+        (mod) => mod.Chart || mod.default
+      )
+    ),
+  },
   'rimba-raya-burning': {
     Map: dynamic(() =>
       import('../../posts/rimba-raya-burning/map.js').then(
