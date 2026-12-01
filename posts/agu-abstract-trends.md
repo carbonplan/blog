@@ -6,7 +6,7 @@ authors:
   - Tyler Kukla
   - Chris Allen
 date: 12-1-2026
-summary: AGU abstracts are a window into Earth scientists’ shifting research interests. This year’s meeting will include more research on CDR and SRM than ever.
+summary: AGU abstracts are a window into Earth scientists’ shifting research interests. This year’s meeting will include more research on CDR and SRM than ever before.
 components:
   - name: Chart
     src: ./chart.js
