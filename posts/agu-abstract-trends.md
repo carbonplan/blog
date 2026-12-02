@@ -12,7 +12,7 @@ components:
     src: ./chart.js
 ---
 
-Next week, we will attend the 2026 American Geophysical Union (AGU) [annual meeting](https://www.agu.org/annual-meeting), along with tens of thousands of our colleagues from across the Earth sciences. AGU presentations include a lot of work in progress, so the meetings offer rough, but timely, snapshots of what Earth scientists are working on and how research efforts change over time. We wanted to use those snapshots to look at carbon dioxide removal (CDR) and solar radiation management (SRM), two climate engineering pathways where real-world activity is moving fast, and the science needs to keep up. Anecdotally, both topics have felt more prominent at AGU in recent years. We were curious if the numbers bear that out, and how the two topics compare.
+Next week, we will attend the 2026 American Geophysical Union (AGU) [annual meeting](https://www.agu.org/annual-meeting), along with tens of thousands of our colleagues from across the Earth sciences. AGU presentations include a lot of work in progress, so the meetings offer rough, but timely, snapshots of what Earth scientists are working on and how research efforts change over time. We wanted to use those snapshots to look at carbon dioxide removal (CDR) and solar radiation modification (SRM), two climate engineering pathways where real-world activity is moving fast, and the science needs to keep up. Anecdotally, both topics have felt more prominent at AGU in recent years. We were curious if the numbers bear that out, and how the two topics compare.
 
 To test our impressions, we turned to the trove of abstracts that AGU makes [publicly available](https://abstractsearch.agu.org/about/) in an easy-to-search format. After compiling all of the AGU abstracts from the 2014 through 2026 annual meetings, we flagged the ones that mentioned specific CDR and SRM approaches, as well as general CDR and SRM terms. This yielded 2,000 abstracts, which we then grouped into nine subcategories of CDR and five subcategories of SRM. If you want to know more about how exactly we classified the abstracts, check out our [GitHub repository](https://github.com/carbonplan/agu-abstract-analysis).
 
@@ -20,7 +20,7 @@ The data support our impressions — the number of both CDR and SRM abstracts at
 
 ## Climate engineering research overall is accelerating
 
-There will be more presentations about CDR and SRM at this year's meeting than ever before, in both absolute and relative terms. The number of AGU abstracts mentioning either topic has grown from 67 in 2014 to 385 in 2026 — a more than five-fold increase. At the same time, the total number of abstracts has not changed much over this period, so the percentage mentioning CDR and/or SRM has increased by a similar relative amount, from 0.3 to 1.6 percent.
+There will be more presentations about CDR and SRM at this year's meeting than ever before, in both absolute and relative terms (Figure 1). The number of AGU abstracts mentioning either topic has grown from 67 in 2014 to 385 in 2026 — a more than five-fold increase. At the same time, the total number of abstracts has not changed much over this period, so the percentage mentioning CDR and/or SRM has increased by a similar relative amount, from 0.3 to 1.6 percent.
 
 <Figure>
   <Chart />
@@ -50,6 +50,6 @@ Poking around AGU abstracts turned up some other interesting patterns. While our
 
 ## See you at AGU
 
-This brief analysis has made us curious about what else there might be to learn from AGU abstracts. We only looked at how often CDR and SRM are discussed in AGU abstracts, not _how_ they are discussed, or by whom. Others might evaluate whether the tone of CDR and SRM research has changed over time (e.g., becoming more or less skeptical), analyze the institutional composition and collaboration networks of CDR and SRM researchers, or contrast trends at AGU with those at other meetings, like the European Geosciences Union, that draw in researchers from different geographic areas.
+This brief analysis has made us curious about what else there might be to learn from AGU abstracts. We only looked at how often CDR and SRM are discussed in AGU abstracts, not _how_ they are discussed, or by whom. Others might evaluate whether the tone of CDR and SRM research has changed over time (e.g., becoming more or less skeptical), analyze the institutional composition and collaboration networks of CDR and SRM researchers, or contrast trends at AGU with those at other meetings, like the European Geosciences Union General Assembly, that draw in researchers from different geographic areas.
 
 To dig into the data yourself, check out our simple [tool](https://carbonplan.org/research/agu-abstracts), which lets you explore more fine-grained patterns, like how enhanced weathering compares to CDR as a whole, or when marine cloud brightening research took off. If you see us at AGU, we would love to hear what you make of these trends in CDR and SRM research.
