@@ -1,16 +1,16 @@
 ---
 version: 1.0.0
-title: Rimba Raya, the fifth largest offset project in the world, has burned
+title: Rimba Raya, the fifth-largest offset project in the world, has burned
 authors:
   - Grayson Badgley
 date: 11-30-2026
-summary: A series of wildfires in southern Borneo have burned a significant fraction of the world’s fifth largest offset project.
+summary: A series of wildfires in southern Borneo have burned a significant fraction of the world’s fifth-largest offset project.
 components:
   - name: Map
     src: ./map.js
 ---
 
-The fifth largest offset project on the planet — Rimba Raya ([VCS674](https://carbonplan.org/research/offsets-db/projects/VCS674)) — has been severely burned. Fires started burning through the project in August 2026 and have burned over 25 percent of the project's area.
+The fifth-largest offset project on the planet — Rimba Raya ([VCS674](https://carbonplan.org/research/offsets-db/projects/VCS674)) — has been severely burned. Fires started burning through the project in August 2026 and have burned over 25 percent of the project's area.
 
 Rimba Raya is among the largest offset projects in the world. Located in south-central Borneo, Rimba Raya covers a stretch of extraordinarily carbon-dense peatland forests. Originally developed in 2011, Rimba Raya sought to slow the development of palm plantations in the region. Conversion to plantations would not only have resulted in the loss of natural forest, it could also have destabilized the carbon locked up in the peat underlying much of the project. Development of those plantations has not come to pass and, as a consequence, Rimba Raya has generated more than 33.6 million offset credits to date.
 
