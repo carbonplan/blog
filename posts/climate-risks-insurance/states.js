@@ -127,7 +127,7 @@ const States = () => {
 
   useEffect(() => {
     json(
-      'https://storage.googleapis.com/carbonplan-data/raw/us-atlas/states-albers-10m.json'
+      'https://carbonplan-data.s3.us-west-2.amazonaws.com/raw/us-atlas/states-albers-10m.json'
     ).then((us) => setStateData(feature(us, us.objects.states)))
   }, [])
 
