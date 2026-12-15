@@ -60,7 +60,7 @@ For the simplest possible example, the following code renders a 2D map of global
 import { Map, Raster, Line } from '@carbonplan/maps'
 import { useColormap } from '@carbonplan/colormaps'
 
-const bucket = 'https://storage.googleapis.com/carbonplan-maps/'
+const bucket = 'https://carbonplan-maps.s3.us-west-2.amazonaws.com/'
 
 const colormap = useColormap('warm')
 
@@ -74,7 +74,7 @@ const colormap = useColormap('warm')
     colormap={colormap}
     clim={[-20,30]}
     source={bucket + 'v2/demo/2d/tavg'}
-    variable={'​​tavg'}
+    variable={'tavg'}
   />
 </Map>
 ```
